@@ -1,0 +1,133 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: white; 
+}
+
+/* navigation menu ki styling :- */
+nav a {
+    text-decoration: none;
+    color: #333; 
+    margin-left: 25px;
+    font-size: 16px; 
+}
+
+/* Hero section styling:- */
+.hero {
+    background-color: #f0edff;
+    padding: 100px 60px;
+    text-align: center;
+}
+
+/* hero section heading or paragraph:- */
+
+.hero h1 {
+    font-size: 48px;
+    color: #252044;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    background-color: #6c5ce7;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.services {
+    padding: 60px;
+    text-align: center;
+    background-color: white;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.services h2 {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f8f7ff;
+}
+
+.services h2 {
+    font-size: 32px;
+    color: #252044;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.service-card {
+    background-color: white;
+    padding: 30px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+.services-card {
+    background-color: white;
+    padding: 30px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+.services-card h3 {
+color: #6c5ce7;
+font-size: 22px;
+margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+@media (max-width: 768x) {
+
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .services {
+        padding: 40px 15px;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+}
